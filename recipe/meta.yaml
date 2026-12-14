@@ -3,7 +3,7 @@
 
 package:
   name: r-matrixtests
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: ccbf024557331a2ef0156f1c7c9c61f1c07c711c52bb8302aa5dd0d0411c2666
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
